@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ember & Oak Coffee Co. — Small-Batch Roasted Coffee</title>
+<meta name="description" content="Ember & Oak Coffee Co. — small-batch roasted beans and hand-pulled drinks. Order beans, visit the bar, or say hello.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<header class="site-nav">
+  <div class="container">
+    <a href="index.html" class="brand">
+      <svg class="mark" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="20" cy="20" r="17" stroke-width="1.6"/>
+        <path d="M20 11c-3 3-3 6 0 9s3 6 0 9c3-1 6-4 6-9s-3-8-6-9Z"/>
+      </svg>
+      Ember & Oak
+    </a>
+    <nav class="nav-links" id="nav-links">
+      <a href="index.html" data-page="index.html">Home</a>
+      <a href="menu.html" data-page="menu.html">Menu</a>
+      <a href="about.html" data-page="about.html">About</a>
+      <a href="contact.html" data-page="contact.html">Contact</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="contact.html" class="btn btn-ghost">Say hello</a>
+      <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero on-dark">
+  <div class="container">
+    <div class="hero-copy">
+      <span class="eyebrow">Small-batch roastery · Est. 2016</span>
+      <h1>Roasted in small batches, <em>brewed with intent.</em></h1>
+      <p class="lede">We source directly from growers, roast in 12kg batches twice a week, and pour every cup like it's the only one we're making today.</p>
+      <div class="hero-actions">
+        <a href="menu.html" class="btn btn-primary">View the menu</a>
+        <a href="about.html" class="btn btn-ghost">Our story</a>
+      </div>
+      <div class="roast-dial" data-roast="0.65" style="margin-top:44px;">
+        <svg viewBox="0 0 48 48">
+          <circle class="dial-track" cx="24" cy="24" r="21"/>
+          <circle class="dial-fill" cx="24" cy="24" r="21"/>
+        </svg>
+        <span class="dial-label">Today's roast<b>Medium–Dark, City+</b></span>
+      </div>
+    </div>
+    <div class="hero-art">
+      <img src="images/hero-illus.svg" alt="Illustration of a steaming cup of coffee">
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHY US ============ -->
+<section>
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Why Ember & Oak</span>
+      <h2>Coffee, treated like a craft, not a commodity.</h2>
+    </div>
+    <div class="feature-grid reveal">
+      <div class="feature">
+        <span class="num">01 / Sourcing</span>
+        <h3>Traceable to the farm</h3>
+        <p>Every bag lists origin, altitude and the co-op or estate it came from — no blends hiding behind vague names.</p>
+      </div>
+      <div class="feature">
+        <span class="num">02 / Roasting</span>
+        <h3>Small drum, close attention</h3>
+        <p>We roast in 12kg batches on a vintage drum roaster, adjusting by ear and smell, not just a profile on a screen.</p>
+      </div>
+      <div class="feature">
+        <span class="num">03 / Serving</span>
+        <h3>Dialed in daily</h3>
+        <p>Grind, dose and shot time get re-checked every morning, because the same beans pull differently in different weather.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FEATURED PRODUCTS ============ -->
+<section class="section-dark">
+  <div class="container">
+    <div class="section-head reveal on-dark">
+      <span class="eyebrow">From the shelf</span>
+      <h2 style="color:var(--parchment)">A few favorites to start with</h2>
+    </div>
+
+    <div class="product-grid reveal">
+      <article class="card">
+        <div class="card-media"><img src="images/bag-single-origin.svg" alt="Bag of single origin coffee beans"></div>
+        <div class="card-body">
+          <div class="card-top">
+            <div>
+              <h3>Finca Roja</h3>
+              <span class="card-origin">Huila, Colombia</span>
+            </div>
+          </div>
+          <p class="desc">Red cherry, brown sugar, a clean citrus snap on the finish. Washed process.</p>
+          <div class="card-footer">
+            <span class="price">$19<span class="unit">/ 12oz bag</span></span>
+            <button class="card-cta" data-product="Finca Roja — Huila, Colombia">Ask about this</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-media"><img src="images/bag-house-blend.svg" alt="Bag of house blend coffee beans"></div>
+        <div class="card-body">
+          <div class="card-top">
+            <div>
+              <h3>Oak House Blend</h3>
+              <span class="card-origin">Colombia · Ethiopia</span>
+            </div>
+          </div>
+          <p class="desc">Our everyday cup — milk chocolate, toasted hazelnut, easy on espresso or drip.</p>
+          <div class="card-footer">
+            <span class="price">$17<span class="unit">/ 12oz bag</span></span>
+            <button class="card-cta" data-product="Oak House Blend">Ask about this</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-media"><img src="images/bag-dark-roast.svg" alt="Bag of dark roast coffee beans"></div>
+        <div class="card-body">
+          <div class="card-top">
+            <div>
+              <h3>Ember Dark</h3>
+              <span class="card-origin">Sumatra, Indonesia</span>
+            </div>
+          </div>
+          <p class="desc">Cedar, dark cocoa, low acidity and a long, syrupy body. Built for cold mornings.</p>
+          <div class="card-footer">
+            <span class="price">$18<span class="unit">/ 12oz bag</span></span>
+            <button class="card-cta" data-product="Ember Dark — Sumatra">Ask about this</button>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <div style="text-align:center; margin-top:48px;">
+      <a href="menu.html" class="btn btn-ghost on-dark">See full menu</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ VISIT STRIP ============ -->
+<section class="section-alt">
+  <div class="container" style="display:flex; justify-content:space-between; align-items:center; gap:30px; flex-wrap:wrap;">
+    <div class="reveal">
+      <span class="eyebrow">Come by</span>
+      <h2 style="margin-bottom:0;">Open daily, 7am – 5pm.</h2>
+    </div>
+    <a href="contact.html" class="btn btn-primary reveal">Get directions</a>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="index.html" class="brand">
+          <svg class="mark" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="20" cy="20" r="17" stroke-width="1.6"/>
+            <path d="M20 11c-3 3-3 6 0 9s3 6 0 9c3-1 6-4 6-9s-3-8-6-9Z"/>
+          </svg>
+          Ember & Oak
+        </a>
+        <p>Small-batch roasted coffee, poured with intent. Beans and drinks, seven days a week.</p>
+      </div>
+      <div class="footer-cols">
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <a href="index.html">Home</a>
+          <a href="menu.html">Menu</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h4>Visit</h4>
+          <p>Kaplag, Candagsao<br>Lapu-Lapu City, Cebu, Philippines</p>
+          <p>7:00 AM – 5:00 PM daily</p>
+        </div>
+        <div class="footer-col">
+          <h4>Say hello</h4>
+          <a href="mailto:jasperpaquibot22@gmail.com">jasperpaquibot22@gmail.com</a>
+          <a href="tel:+639277975685 ">+63 927 797 5685</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Ember & Oak Coffee Co.</span>
+      <span>Roasted with intent, since 2016.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

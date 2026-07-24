@@ -1,0 +1,7 @@
+{
+    "name": "emberoak/contact-form",
+    "description": "Contact form mailer for the Ember & Oak Coffee Co. website",
+    "require": {
+        "phpmailer/phpmailer": "^6.9"
+    }
+}

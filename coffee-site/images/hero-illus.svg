@@ -1,0 +1,32 @@
+<svg viewBox="0 0 460 460" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration of a steaming cup of coffee">
+  <defs>
+    <linearGradient id="cupGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3a271b"/>
+      <stop offset="100%" stop-color="#2B1D14"/>
+    </linearGradient>
+  </defs>
+  <circle cx="230" cy="230" r="200" fill="none" stroke="rgba(244,235,221,0.08)" stroke-width="1"/>
+  <circle cx="230" cy="230" r="160" fill="none" stroke="rgba(198,139,62,0.35)" stroke-width="1" stroke-dasharray="4 7"/>
+
+  <!-- steam -->
+  <path d="M188 120 C170 100, 200 85, 185 60" fill="none" stroke="#C68B3E" stroke-width="4" stroke-linecap="round" opacity="0.55"/>
+  <path d="M230 120 C212 100, 242 85, 227 55" fill="none" stroke="#C68B3E" stroke-width="4" stroke-linecap="round" opacity="0.75"/>
+  <path d="M272 120 C254 100, 284 85, 269 60" fill="none" stroke="#C68B3E" stroke-width="4" stroke-linecap="round" opacity="0.55"/>
+
+  <!-- saucer -->
+  <ellipse cx="230" cy="335" rx="130" ry="16" fill="#1B120D"/>
+  <!-- cup body -->
+  <path d="M120 165 L150 300 Q152 320 175 320 L290 320 Q313 320 315 300 L345 165 Z" fill="url(#cupGrad)" stroke="#C68B3E" stroke-width="2"/>
+  <!-- coffee surface -->
+  <ellipse cx="232" cy="168" rx="112" ry="18" fill="#7a4a26"/>
+  <ellipse cx="232" cy="168" rx="112" ry="18" fill="none" stroke="#C68B3E" stroke-width="2"/>
+  <!-- handle -->
+  <path d="M345 190 C400 190, 400 265, 345 262" fill="none" stroke="#C68B3E" stroke-width="10" stroke-linecap="round"/>
+
+  <!-- roast beans scatter -->
+  <g fill="#8B9A6B" opacity="0.85">
+    <ellipse cx="90" cy="360" rx="10" ry="6" transform="rotate(20 90 360)"/>
+    <ellipse cx="112" cy="378" rx="10" ry="6" transform="rotate(-15 112 378)"/>
+    <ellipse cx="360" cy="365" rx="10" ry="6" transform="rotate(35 360 365)"/>
+  </g>
+</svg>

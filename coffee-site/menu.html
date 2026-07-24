@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Menu — Ember & Oak Coffee Co.</title>
+<meta name="description" content="Coffee beans and hand-pulled drinks from Ember & Oak — prices, origins and roast levels.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<header class="site-nav">
+  <div class="container">
+    <a href="index.html" class="brand">
+      <svg class="mark" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="20" cy="20" r="17" stroke-width="1.6"/>
+        <path d="M20 11c-3 3-3 6 0 9s3 6 0 9c3-1 6-4 6-9s-3-8-6-9Z"/>
+      </svg>
+      Ember & Oak
+    </a>
+    <nav class="nav-links" id="nav-links">
+      <a href="index.html" data-page="index.html">Home</a>
+      <a href="menu.html" data-page="menu.html">Menu</a>
+      <a href="about.html" data-page="about.html">About</a>
+      <a href="contact.html" data-page="contact.html">Contact</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="contact.html" class="btn btn-ghost">Say hello</a>
+      <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ============ PAGE HEADER ============ -->
+<section class="page-header">
+  <div class="container">
+    <span class="eyebrow">Beans & drinks</span>
+    <h1>The menu</h1>
+    <p class="lede">Bags to take home, and drinks pulled to order at the bar. Tap "Ask about this" on anything and we'll pick it up in the message.</p>
+  </div>
+</section>
+
+<!-- ============ MENU ============ -->
+<section>
+  <div class="container">
+
+    <div class="filter-tabs">
+      <button class="filter-tab active" data-filter="all">All</button>
+      <button class="filter-tab" data-filter="beans">Beans</button>
+      <button class="filter-tab" data-filter="drinks">Drinks</button>
+    </div>
+
+    <div class="product-grid">
+
+      <!-- BEANS -->
+      <article class="card" data-category="beans">
+        <div class="card-media"><img src="images/bag-single-origin.svg" alt="Bag of Finca Roja single origin beans"></div>
+        <div class="card-body">
+          <div class="card-top">
+            <div><h3>Finca Roja</h3><span class="card-origin">Huila, Colombia</span></div>
+            <div class="roast-dial" data-roast="0.35"><svg viewBox="0 0 48 48"><circle class="dial-track" cx="24" cy="24" r="21"/><circle class="dial-fill" cx="24" cy="24" r="21"/></svg></div>
+          </div>
+          <p class="desc">Red cherry, brown sugar, a clean citrus snap on the finish. Washed process, light-medium roast.</p>
+          <div class="card-footer">
+            <span class="price">$19<span class="unit">/ 12oz bag</span></span>
+            <button class="card-cta" data-product="Finca Roja — Huila, Colombia (12oz bag, $19)">Ask about this</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-category="beans">
+        <div class="card-media"><img src="images/bag-house-blend.svg" alt="Bag of Oak House Blend beans"></div>
+        <div class="card-body">
+          <div class="card-top">
+            <div><h3>Oak House Blend</h3><span class="card-origin">Colombia · Ethiopia</span></div>
+            <div class="roast-dial" data-roast="0.55"><svg viewBox="0 0 48 48"><circle class="dial-track" cx="24" cy="24" r="21"/><circle class="dial-fill" cx="24" cy="24" r="21"/></svg></div>
+          </div>
+          <p class="desc">Our everyday cup — milk chocolate, toasted hazelnut, easy on espresso or drip. Medium roast.</p>
+          <div class="card-footer">
+            <span class="price">$17<span class="unit">/ 12oz bag</span></span>
+            <button class="card-cta" data-product="Oak House Blend (12oz bag, $17)">Ask about this</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-category="beans">
+        <div class="card-media"><img src="images/bag-dark-roast.svg" alt="Bag of Ember Dark roast beans"></div>
+        <div class="card-body">
+          <div class="card-top">
+            <div><h3>Ember Dark</h3><span class="card-origin">Sumatra, Indonesia</span></div>
+            <div class="roast-dial" data-roast="0.9"><svg viewBox="0 0 48 48"><circle class="dial-track" cx="24" cy="24" r="21"/><circle class="dial-fill" cx="24" cy="24" r="21"/></svg></div>
+          </div>
+          <p class="desc">Cedar, dark cocoa, low acidity and a long, syrupy body. Built for cold mornings. Dark roast.</p>
+          <div class="card-footer">
+            <span class="price">$18<span class="unit">/ 12oz bag</span></span>
+            <button class="card-cta" data-product="Ember Dark — Sumatra (12oz bag, $18)">Ask about this</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-category="beans">
+        <div class="card-media"><img src="images/bag-single-origin.svg" alt="Bag of Kirinyaga single origin beans"></div>
+        <div class="card-body">
+          <div class="card-top">
+            <div><h3>Kirinyaga AA</h3><span class="card-origin">Kirinyaga, Kenya</span></div>
+            <div class="roast-dial" data-roast="0.3"><svg viewBox="0 0 48 48"><circle class="dial-track" cx="24" cy="24" r="21"/><circle class="dial-fill" cx="24" cy="24" r="21"/></svg></div>
+          </div>
+          <p class="desc">Blackcurrant, tomato leaf, bright and juicy acidity. Washed process, light roast.</p>
+          <div class="card-footer">
+            <span class="price">$21<span class="unit">/ 12oz bag</span></span>
+            <button class="card-cta" data-product="Kirinyaga AA — Kenya (12oz bag, $21)">Ask about this</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- DRINKS -->
+      <article class="card" data-category="drinks">
+        <div class="card-media"><img src="images/cup-espresso.svg" alt="Cup of espresso"></div>
+        <div class="card-body">
+          <div class="card-top"><div><h3>Espresso</h3><span class="card-origin">Double shot</span></div></div>
+          <p class="desc">Pulled from the current single origin. Short, syrupy, no dilution.</p>
+          <div class="card-footer">
+            <span class="price">$3.25</span>
+            <button class="card-cta" data-product="Espresso, double shot ($3.25)">Ask about this</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-category="drinks">
+        <div class="card-media"><img src="images/cup-cappuccino.svg" alt="Cup of cappuccino"></div>
+        <div class="card-body">
+          <div class="card-top"><div><h3>Cappuccino</h3><span class="card-origin">8oz</span></div></div>
+          <p class="desc">Equal parts espresso, steamed milk, microfoam. Classic ratio, no shortcuts.</p>
+          <div class="card-footer">
+            <span class="price">$4.50</span>
+            <button class="card-cta" data-product="Cappuccino, 8oz ($4.50)">Ask about this</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-category="drinks">
+        <div class="card-media"><img src="images/cup-latte.svg" alt="Glass of iced latte"></div>
+        <div class="card-body">
+          <div class="card-top"><div><h3>Iced Latte</h3><span class="card-origin">12oz</span></div></div>
+          <p class="desc">Double shot over milk and ice. Try it with the Oak House Blend.</p>
+          <div class="card-footer">
+            <span class="price">$5.00</span>
+            <button class="card-cta" data-product="Iced Latte, 12oz ($5.00)">Ask about this</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-category="drinks">
+        <div class="card-media"><img src="images/cup-espresso.svg" alt="Cup of pour-over coffee"></div>
+        <div class="card-body">
+          <div class="card-top"><div><h3>Pour-Over</h3><span class="card-origin">Your choice of bean</span></div></div>
+          <p class="desc">Hand-poured, single cup, brewed to order. Ask your barista what's brightest today.</p>
+          <div class="card-footer">
+            <span class="price">$5.50</span>
+            <button class="card-cta" data-product="Pour-Over, single cup ($5.50)">Ask about this</button>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="index.html" class="brand">
+          <svg class="mark" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="20" cy="20" r="17" stroke-width="1.6"/>
+            <path d="M20 11c-3 3-3 6 0 9s3 6 0 9c3-1 6-4 6-9s-3-8-6-9Z"/>
+          </svg>
+          Ember & Oak
+        </a>
+        <p>Small-batch roasted coffee, poured with intent. Beans and drinks, seven days a week.</p>
+      </div>
+      <div class="footer-cols">
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <a href="index.html">Home</a>
+          <a href="menu.html">Menu</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h4>Visit</h4>
+          <p>Kaplag, Candagsao<br>Lapu-Lapu City, Cebu, Philippines</p>
+          <p>7:00 AM – 5:00 PM daily</p>
+        </div>
+        <div class="footer-col">
+          <h4>Say hello</h4>
+          <a href="mailto:jasperpaquibot22@gmail.com">jasperpaquibot22@gmail.com</a>
+          <a href="tel:+639277975685 ">+63 927 797 5685</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Ember & Oak Coffee Co.</span>
+      <span>Roasted with intent, since 2016.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+<svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration of an espresso cup">
+  <path d="M110 90 C95 75, 125 60, 110 40" fill="none" stroke="#C68B3E" stroke-width="4" stroke-linecap="round" opacity="0.6"/>
+  <path d="M150 90 C135 75, 165 60, 150 38" fill="none" stroke="#C68B3E" stroke-width="4" stroke-linecap="round" opacity="0.8"/>
+  <path d="M190 90 C175 75, 205 60, 190 40" fill="none" stroke="#C68B3E" stroke-width="4" stroke-linecap="round" opacity="0.6"/>
+  <ellipse cx="150" cy="235" rx="85" ry="12" fill="#1B120D"/>
+  <path d="M95 110 L112 210 Q113 224 128 224 L172 224 Q187 224 188 210 L205 110 Z" fill="#2B1D14" stroke="#C68B3E" stroke-width="2"/>
+  <ellipse cx="150" cy="112" rx="55" ry="10" fill="#5c3a20"/>
+  <ellipse cx="150" cy="112" rx="55" ry="10" fill="none" stroke="#C68B3E" stroke-width="2"/>
+  <path d="M205 125 C235 125, 235 165, 205 163" fill="none" stroke="#C68B3E" stroke-width="7" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,8 @@
+<svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration of a cappuccino cup">
+  <ellipse cx="150" cy="235" rx="90" ry="13" fill="#1B120D"/>
+  <path d="M90 105 L108 205 Q109 220 125 220 L175 220 Q191 220 192 205 L210 105 Z" fill="#2B1D14" stroke="#C68B3E" stroke-width="2"/>
+  <ellipse cx="150" cy="107" rx="60" ry="11" fill="#efe3cc"/>
+  <ellipse cx="150" cy="107" rx="60" ry="11" fill="none" stroke="#C68B3E" stroke-width="2"/>
+  <path d="M110 103 c15 -8 65 -8 80 0" fill="none" stroke="#a97c46" stroke-width="3" stroke-linecap="round" opacity="0.6"/>
+  <path d="M210 118 C242 118, 242 160, 210 158" fill="none" stroke="#C68B3E" stroke-width="8" stroke-linecap="round"/>
+</svg>

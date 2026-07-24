@@ -1,0 +1,11 @@
+<svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration of a coffee bag, single origin">
+  <path d="M95 60 L205 60 L215 260 Q215 275 200 275 L100 275 Q85 275 85 260 Z" fill="#3a2a1c" stroke="#C68B3E" stroke-width="2"/>
+  <path d="M95 60 L105 30 L195 30 L205 60 Z" fill="#2B1D14" stroke="#C68B3E" stroke-width="2"/>
+  <rect x="120" y="15" width="60" height="20" rx="3" fill="#1B120D" stroke="#C68B3E" stroke-width="2"/>
+  <rect x="105" y="120" width="90" height="60" rx="2" fill="none" stroke="#C68B3E" stroke-width="1.5"/>
+  <text x="150" y="145" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="#C68B3E" letter-spacing="1">SINGLE</text>
+  <text x="150" y="162" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="#C68B3E" letter-spacing="1">ORIGIN</text>
+  <circle cx="150" cy="220" r="4" fill="#8B9A6B"/>
+  <circle cx="165" cy="228" r="4" fill="#8B9A6B"/>
+  <circle cx="135" cy="228" r="4" fill="#8B9A6B"/>
+</svg>
